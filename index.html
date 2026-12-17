@@ -3,8 +3,8 @@
 <head><meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Ponudba za AI podporo · Global Disruption">
-<title>Ponudba za AI podporo · Global Disruption</title>
+<meta name="description" content="Ponudba za uvajanje UI · Global Disruption">
+<title>Ponudba za uvajanje UI · Global Disruption</title>
 <style>
 :root{--indigo:#362e6b;--terra:#d47a20;--ink:#2a2633;--muted:#55516a;--paper:#f6f5fa;--line:#e0daea;--soft:#edeaf6}
 *{box-sizing:border-box}
@@ -18,8 +18,8 @@ h3{font-size:19px;line-height:1.35;font-weight:650;color:var(--indigo)}
 .brand{font-weight:750;color:var(--indigo);letter-spacing:.13em;text-transform:uppercase}
 .hero{position:relative;isolation:isolate;overflow:hidden;padding:54px 52px 46px;margin:0 -12px;border-radius:26px;color:#fff;background:linear-gradient(115deg,#282148 0%,#362e6b 62%,#51438d 100%);box-shadow:0 24px 65px #362e6b22}
 .hero:before{content:"";position:absolute;left:0;top:0;width:125px;height:6px;background:var(--terra);border-radius:0 0 7px 0}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:24px;align-items:center}
-.brainwrap{position:relative;height:430px;margin-right:-26px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 410px;gap:18px;align-items:center}
+.brainwrap{position:relative;height:450px;margin-right:-34px}
 #brain{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:pointer}
 #brainstill{display:none}
 .kicker{color:#ffc483;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:22px}
@@ -32,17 +32,47 @@ h1{color:#fff;font-size:clamp(32px,4vw,44px);line-height:1.12;letter-spacing:-.0
 .btn.ghost{color:#fff;border-color:#ffffff55}.btn.ghost:hover{background:#ffffff14}
 .btn:focus-visible{outline:3px solid #ffc483;outline-offset:3px}
 section{margin-top:56px}
-.intro{color:var(--muted);max-width:760px}
+.intro{color:var(--muted);text-wrap:pretty}
 .topics{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
 .topic{background:#fff;border:1px solid var(--line);border-radius:17px;padding:24px 26px}
 .topic p{margin-top:8px}
 .topic.open{background:var(--soft);border-style:dashed;border-color:#b9aed3}
-.flow{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:24px}
-.flow li{border-top:3px solid var(--terra);padding-top:14px}
-.flow .num{display:block;font:34px/1 Georgia,serif;color:var(--terra);margin-bottom:8px}
-.flow h3{margin:0 0 6px}
-.offer{background:#fff;border:1px solid var(--line);border-top:5px solid var(--terra);border-radius:17px;padding:34px 38px 32px}
-.offer dl{margin-top:16px}
+.steps{position:relative;overflow:hidden;margin-left:-12px;margin-right:-12px;padding:44px 52px 48px;border-radius:26px;color:#fff;background:linear-gradient(115deg,#282148 0%,#362e6b 62%,#51438d 100%);box-shadow:0 24px 65px #362e6b22}
+.steps h2{color:#fff;margin-bottom:0;text-align:center}
+.track{position:relative;margin-top:30px;--p:1;--n:56px;--g:22px}
+.rail{position:absolute;left:calc((100% - 2*var(--g))/6);right:calc((100% - 2*var(--g))/6);top:calc(var(--n)/2 - 2px);height:4px;border-radius:4px;background:#ffffff1f}
+.rail i{position:absolute;inset:0;border-radius:4px;background:linear-gradient(90deg,#d47a20,#ffb465);transform:scaleX(var(--p));transform-origin:0 0}
+.rail b{position:absolute;top:50%;left:calc(var(--h,0)*100%);width:18px;height:18px;margin:-9px;border-radius:50%;background:#fff3e2;box-shadow:0 0 0 5px #ffb46555,0 0 26px 10px #ff9a3c99;opacity:0}
+.flow{position:relative;list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--g)}
+.flow li{display:flex;flex-direction:column;align-items:center;text-align:center}
+.flow .num{display:grid;place-items:center;width:var(--n);height:var(--n);border-radius:50%;font:700 20px/1 Inter,"Segoe UI",Arial,sans-serif;color:#221b35;background:#ffa94f;border:4px solid #362e6b;box-shadow:0 0 0 2px #ffa94f,0 0 24px #ff9a3c66;transition:background .35s,color .35s,box-shadow .35s}
+.flow .card{flex:1;width:100%;margin-top:18px;padding:22px 22px 24px;border-radius:17px;background:#ffffff12;border:1px solid #ffffff2b;border-top:3px solid #ffa94f;transition:opacity .6s,transform .6s cubic-bezier(.2,.9,.3,1.2),background .4s,border-color .4s}
+.flow .card:hover{background:#ffffff1f;transform:translateY(-4px)}
+.flow svg{display:block;width:46px;height:46px;margin:0 auto 12px;fill:none;stroke:#ffbd78;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.flow svg *{stroke-dasharray:1;stroke-dashoffset:0;transition:stroke-dashoffset .9s .15s ease-out}
+.flow h3{color:#fff;margin:0 0 6px;text-wrap:balance}.flow p{color:#e8e3f5;text-wrap:pretty}
+.flow .wait .num{color:#cfc6ea;background:#41377a;box-shadow:0 0 0 2px #ffffff3d}
+.flow .wait .card{opacity:.35;transform:translateY(18px);border-top-color:#ffffff2b}
+.flow .wait svg *{stroke-dashoffset:1}
+.flow .hit .num{animation:hit .9s ease-out}.flow .hit .card{background:#ffffff24}
+.rail:after{content:"";position:absolute;inset:-1px;border-radius:5px;opacity:0;background:#ffd9a8;box-shadow:0 0 22px 5px #ff9a3c99}
+.whole .rail:after{animation:whole 1.5s ease-out}.whole .num{animation:hit 1.3s ease-out}
+@keyframes whole{0%{opacity:0}25%{opacity:1}100%{opacity:0}}
+@keyframes hit{0%{box-shadow:0 0 0 2px #ffa94f,0 0 0 0 #ffa94fcc}100%{box-shadow:0 0 0 2px #ffa94f,0 0 0 26px #ffa94f00}}
+.offer{background:#fff;border:1px solid var(--line);border-top:5px solid var(--terra);border-radius:17px;scroll-margin-top:16px;transition:box-shadow .3s}
+.offer.closed:hover{box-shadow:0 16px 44px #362e6b24}
+.offer h2{margin:0;font-size:30px}
+.toggle{display:flex;width:100%;align-items:center;justify-content:space-between;gap:16px;padding:28px 38px;border:0;border-radius:13px;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.toggle:focus-visible{outline:3px solid var(--terra);outline-offset:-3px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:11px;background:#ee9c43;color:#221b35;font:650 16px/1.3 Inter,"Segoe UI",Arial,sans-serif}
+.toggle:hover .pill{background:#ffb465}
+.pill svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transform:rotate(180deg);transition:transform .35s}
+.closed .pill svg{transform:none}.closed .pill{animation:call 2.6s ease-out infinite}
+@keyframes call{0%{box-shadow:0 0 0 0 #ee9c4399}60%,100%{box-shadow:0 0 0 14px #ee9c4300}}
+.fold{display:grid;grid-template-rows:1fr;transition:grid-template-rows .45s ease}
+.foldin{overflow:hidden;min-height:0;padding:0 38px;transition:visibility .45s}.foldin dl{padding-bottom:30px}
+.closed .fold{grid-template-rows:0fr}.closed .foldin{visibility:hidden}
+.offer dl{margin-top:0}
 .offer dl div{display:grid;grid-template-columns:200px 1fr;gap:0 20px;padding:12px 0;border-bottom:1px solid var(--line)}
 .offer dt{font-weight:650;color:var(--indigo)}
 .offer .total{background:var(--indigo);border:0;border-radius:11px;padding:15px 20px;margin:14px -20px;font-size:19px}
@@ -50,7 +80,8 @@ section{margin-top:56px}
 .offer dl div:last-child{border-bottom:0;padding-bottom:0}.offer .brandline{grid-column:2}
 footer{display:flex;justify-content:flex-end;gap:16px;margin-top:18px;padding:18px 0 34px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 @media screen and (max-width:960px){.hero{grid-template-columns:1fr}.brainwrap{height:300px;margin:0}}
-@media screen and (max-width:760px){.wrap{padding:0 18px}.hero{padding:36px 24px 20px;margin:0;border-radius:18px}h1{font-size:clamp(27px,8vw,36px);overflow-wrap:break-word}.brainwrap{height:260px}.topics,.flow{grid-template-columns:1fr}.offer{padding:24px 20px}.offer dl div{grid-template-columns:1fr;gap:2px}.offer .brandline{grid-column:1}.offer .total{margin:14px 0}}
+@media screen and (max-width:760px){.wrap{padding:0 18px}.hero{padding:36px 24px 20px;margin:0;border-radius:18px}h1{font-size:clamp(27px,8vw,36px);overflow-wrap:break-word}.brainwrap{height:260px}.topics,.flow{grid-template-columns:1fr}.steps{margin-left:0;margin-right:0;padding:30px 20px;border-radius:18px}.track{--n:50px;margin-top:24px}.flow .num{font-size:18px}.flow .card,.flow .card:hover,.flow .hit .card{margin-top:16px;padding:20px 18px;background:#453b80}.flow .wait .card{opacity:1}.flow .wait .card>*{opacity:.35}.flow .card>*{transition:opacity .6s}.rail{left:calc(50% - 2px);right:auto;top:calc(var(--n)/2);bottom:20px;width:4px;height:auto}.rail i{transform:scaleY(var(--p));background:linear-gradient(180deg,#d47a20,#ffb465)}.rail b{left:50%;top:calc(var(--h,0)*100%)}.toggle{padding:20px}.foldin{padding:0 20px}.foldin dl{padding-bottom:20px}.offer dl div{grid-template-columns:1fr;gap:2px}.offer .brandline{grid-column:1}.offer .total{margin:14px 0}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 @media print{
 @page{size:A4;margin:12mm 14mm}
 body{background:#fff;font-size:9.4pt;line-height:1.42;print-color-adjust:exact;-webkit-print-color-adjust:exact}
@@ -59,87 +90,154 @@ body{background:#fff;font-size:9.4pt;line-height:1.42;print-color-adjust:exact;-
 .kicker{font-size:8pt;margin-bottom:8px}h1{font-size:19pt;line-height:1.14}.subtitle{font-size:11.5pt;margin-top:8px}.lead{margin-top:7px;max-width:none}
 section{margin-top:15px}h2{font-size:15pt;margin-bottom:3px;break-after:avoid}h3{font-size:10pt;break-after:avoid}.intro{max-width:none}
 .topics{gap:8px;margin-top:9px}.topic{padding:8px 12px;border-radius:7px;break-inside:avoid}.topic p{margin-top:3px}
-.steps{break-before:page;margin-top:0}.flow{gap:16px;margin-top:10px}.flow li{border-top-width:2px;padding-top:7px;break-inside:avoid}.flow .num{font-size:17pt;margin-bottom:4px}.flow h3{margin:0 0 3px}
-.offer{margin-top:24px;padding:18px 24px 16px;border-radius:9px;break-inside:avoid;font-size:10pt}.offer dl{margin-top:8px}.offer dl div{grid-template-columns:150px 1fr;gap:0 16px;padding:8px 0}.offer .total{margin:9px -12px;padding:10px 12px;font-size:12.5pt;border-radius:6px}.offer .total dt{white-space:nowrap}
+.steps{break-before:page;margin:0;padding:16px 20px 18px;border-radius:10px;box-shadow:none}.track{--n:34px;--g:12px;margin-top:12px}.rail{height:3px}.rail:after{display:none}.rail i{transform:none}.rail b{display:none}
+.flow .num,.flow .wait .num{font-size:11pt;border-width:3px;color:#221b35;background:#ffa94f;box-shadow:0 0 0 1.5px #ffa94f;transition:none;animation:none}.flow .card,.flow .wait .card{margin-top:9px;padding:10px 12px;border-radius:8px;border-top:2px solid #ffa94f;opacity:1;transform:none;transition:none}.flow svg{width:24px;height:24px;margin:0 auto 5px}.flow svg *,.flow .wait svg *{stroke-dasharray:none;stroke-dashoffset:0;transition:none}.flow h3{margin:0 0 3px}
+.offer{margin-top:20px;padding:15px 24px 13px;border-radius:9px;break-inside:avoid;font-size:10pt}.offer h2{font-size:15pt}.toggle{padding:0}.pill{display:none}.fold,.closed .fold{display:block}.foldin,.closed .foldin{visibility:visible;overflow:visible;padding:0}.offer dl{margin-top:8px}.foldin dl{padding:0}.offer dl div{grid-template-columns:150px 1fr;gap:0 16px;padding:8px 0}.offer .total{margin:9px -12px;padding:10px 12px;font-size:12.5pt;border-radius:6px}.offer .total dt{white-space:nowrap}
 footer{margin-top:14px;padding:8px 0 0;font-size:8.5pt}
 }
 
-.example{margin-top:18px;background:#fff3e4;border-left:5px solid var(--terra);border-radius:0 14px 14px 0;padding:22px 26px}
-.done{margin-top:18px;max-width:860px}
+.topics.three{grid-template-columns:repeat(3,1fr)}
+.example{margin-top:18px;background:#fff3e4;border-left:5px solid var(--terra);border-radius:0 14px 14px 0;padding:22px 26px;text-wrap:pretty}
+.done{margin-top:18px;text-wrap:pretty}
 .offer ul{margin:0;padding-left:18px}
+@media screen and (max-width:900px){.topics.three{grid-template-columns:1fr}}
+@media print{.topics.three{grid-template-columns:repeat(3,1fr)}.example{margin-top:9px;padding:8px 12px;break-inside:avoid}.done{margin-top:8px}
+.steps{break-before:auto;break-inside:avoid;margin-top:15px}.offer{break-inside:auto}.offer dl div{grid-template-columns:185px 1fr;break-inside:avoid}.offer .total dt{white-space:normal}}
 </style></head>
 <body><div class="wrap">
-<div class="masthead"><span class="brand">Global Disruption</span><span>JAPI INŽENIRING d.o.o.</span></div>
+<div class="masthead"><span class="brand">Global Disruption</span><span>JAPI INŽENIRING d.&nbsp;o.&nbsp;o.</span></div>
 <main>
-<header class="hero"><div class="herotext"><p class="kicker">Ponudba</p><h1>Od glasovnega zapisa do urejenega projekta</h1><p class="subtitle">AI podpora za delo v pisarni in na terenu</p><p class="lead">V telefon poveste, kaj ste ugotovili pri stranki. AI pripravi zapis pri projektu in osnutke sporočil za prave sodelavce. Vse se zbira v skupnem spominu podjetja, zato se dogovori ne izgubljajo.</p>
-<div class="actions"><a class="btn main" href="Ponudba-AI-podpora.pdf" download>Prenesi ponudbo v PDF</a><a class="btn ghost" href="#ponudba">Cena in pogoji</a></div></div><div class="brainwrap" aria-hidden="true"><canvas id="brain"></canvas><img id="brainstill" alt=""></div></header>
+<header class="hero"><div class="herotext"><p class="kicker">Ponudba</p><h1>Uvajanje umetne inteligence v poslovne procese</h1><p class="subtitle">Od glasovnega zapisa na terenu do urejenega projekta v pisarni</p><p class="lead">Sodelovanje je zasnovano tako, da izhaja iz vaših delovnih procesov, programov, ki jih že uporabljate, in nalog, s katerimi se srečujete pri vsakodnevnem delu. Skupaj bomo vzpostavili skupno zbirko znanja podjetja ter poiskali načine, kako lahko z uporabo umetne inteligence (UI) informacije med terenom in pisarno prenašate hitreje in zanesljiveje, pri tem pa ohranite nadzor nad vsemi odločitvami.</p><p class="lead">Razvite rešitve boste lahko samostojno uporabljali in nadgrajevali tudi po zaključku sodelovanja.</p>
+<div class="actions"><a class="btn main" href="Ponudba-uvajanje-UI.pdf" download>Prenesi ponudbo v PDF</a><a class="btn ghost" href="#ponudba">Cena in pogoji sodelovanja</a></div></div><div class="brainwrap" aria-hidden="true"><canvas id="brain" data-words='["Skupna zbirka", "Projekti", "Glasovni zapis", "Teren", "Pisarna", "Mere", "Načrti", "Projektant", "Računovodstvo", "Poročila", "Dogovori", "Stranke", "Sporočila", "Montaža", "Odločitve", "Ekipa", "Pregled"]'></canvas><img id="brainstill" alt=""></div></header>
 
-<section aria-labelledby="t-slisal"><h2 id="t-slisal">Kaj sem slišal na srečanju</h2><p class="intro">Omenili ste veliko idej. Večina jih izhaja iz treh potreb.</p>
-<ol class="flow">
-<li><h3>Skupna slika</h3><p>Zapiski in dogovori nastajajo na več mestih, zato se kakšen tudi izgubi. Želite si en skupen prostor, v katerem je zapisano vse pomembno o projektih.</p></li>
-<li><h3>Hitra pot s terena v pisarno</h3><p>Kar ugotovite pri stranki, mora hitro do pravih sodelavcev: do projektanta, računovodstva in drugih.</p></li>
-<li><h3>Manj ročnega dela v računovodstvu</h3><p>Do poročil in pregledov bi radi prišli hitreje.</p></li>
-</ol></section>
-
-<section aria-labelledby="t-korak1"><h2 id="t-korak1">Korak 1: temelj, februar 2027</h2><p class="intro">Začnemo s prvima dvema potrebama, ker sta povezani: vsak glasovni zapis s terena hkrati polni skupni prostor. Do konca februarja dobite:</p>
-<div class="topics">
-<article class="topic"><h3>Pregled dela v pisarni</h3><p>Pogovorim se z vsakim od šestih sodelavcev v pisarni. Dobite kratek pregled: katere programe uporabljate, kje nastajajo zapiski, kje se izgubljajo in kaj se najbolj splača urediti najprej.</p></article>
-<article class="topic"><h3>Skupni spomin podjetja</h3><p>Urejen skupni prostor za projekte, stranke, dogovore in odločitve. Sodelavec vpraša, AI poišče odgovor in pokaže, iz katerega zapisa ga je dobil. Začnemo s tremi do petimi tekočimi projekti.</p></article>
-<article class="topic"><h3>Od glasovnega zapisa do nalog</h3><p>V telefon poveste, kaj ste ugotovili. AI pripravi zapis pri projektu in osnutke sporočil za prave sodelavce. Nobeno sporočilo se ne pošlje, dokler ga ne potrdite.</p></article>
-<article class="topic"><h3>Usposobljena ekipa</h3><p>Pomoč pri ureditvi poslovnih računov AI za pisarno, skupna delavnica na vaših primerih in podpora v prvih tednih uporabe.</p></article>
-</div>
-<p class="example"><strong>Primer.</strong> Pri stranki opazite, da se izmerjena širina ne ujema z načrtom. To poveste v telefon. Pri projektu nastane zapis z datumom in merami, za projektanta pa osnutek sporočila s podatki za popravek načrta. Če gre za nov projekt, nastane še osnutek obvestila računovodstvu, naj ga odpre. Vi preberete, popravite in potrdite.</p>
-<p class="done"><strong>Korak 1 je končan,</strong> ko pot od glasovnega zapisa do osnutkov sporočil deluje na petih resničnih primerih z vašega dela in ko ekipa v skupnem prostoru najde dogovore za izbrane projekte.</p></section>
-
-<section aria-labelledby="t-korak2"><h2 id="t-korak2">Korak 2: mesečno sodelovanje, od marca 2027</h2><p class="intro">Na kratkem mesečnem sestanku skupaj izberemo, kaj je na vrsti. Okvirni obseg je ena do dve rešitvi na mesec, odvisno od zahtevnosti. Vključeni so tudi podpora, popravki in učenje ekipe.</p>
-<ol class="flow">
-<li><h3>Marec: računovodstvo</h3><p>Začnemo z enim poročilom ali pregledom, ki vam danes vzame največ časa. Izberemo ga že februarja, ko vidim vaš program in njegove izvoze.</p></li>
-<li><h3>Pozneje: tedenski pregled projektov</h3><p>Kaj je odprto, kdo je na vrsti in o čem se je treba dogovoriti. To je lahko podlaga za kratek redni sestanek.</p></li>
-<li><h3>Pozneje: druge ideje</h3><p>Ideje s srečanja razvrstimo po tem, koliko časa vam prihranijo.</p></li>
-</ol></section>
-
-<section aria-labelledby="t-podatki"><h2 id="t-podatki">Podatki in meje</h2>
-<div class="topics">
-<article class="topic"><h3>Podatki ostanejo v vašem skupnem prostoru</h3><p>Za pripravo odgovorov jih obdela ponudnik AI (Anthropic), ki jih pri poslovnem računu privzeto ne uporablja za učenje modelov. Pred začetkom podpišemo dogovor o varovanju zaupnih podatkov. Plač in kadrovskih podatkov v korak 1 ne vključujemo.</p></article>
-<article class="topic"><h3>AI pripravi, vaš strokovnjak potrdi</h3><p>Mere, načrte, knjižbe in sporočila pred uporabo vedno pregleda odgovorni sodelavec.</p></article>
-<article class="topic"><h3>Vaši programi ostanejo</h3><p>Povežemo se z njimi, kjer to omogočajo, sicer delamo z izvozi. Če se pokaže, da kakšna zamisel ni izvedljiva ali se ne splača, vam to povem in skupaj izberemo drugo.</p></article>
-<article class="topic"><h3>Rešitve ostanejo pri vas</h3><p>Uporabljate in spreminjate jih lahko tudi po koncu sodelovanja, brez moje naročnine ali licence. Avtorske pravice in pravico do ponovne uporabe pristopov obdržim, vaših podatkov pri tem ne razkrijem.</p></article>
+<section aria-labelledby="t-izhodisca"><h2 id="t-izhodisca">Izhodišča sodelovanja</h2><p class="intro">Na srečanju ste predstavili številne zamisli o uporabi UI. Večina izhaja iz treh potreb, ki jih bomo naslovili postopoma.</p>
+<div class="topics three">
+<article class="topic"><h3>Skupni pregled nad projekti</h3><p>Zapiski in dogovori trenutno nastajajo na različnih mestih, sestanki pa niso redni, zato se nekatere informacije izgubijo. Cilj je skupna zbirka znanja, v kateri so na enem mestu zbrane vse pomembne informacije o projektih, strankah in dogovorih.</p></article>
+<article class="topic"><h3>Hiter prenos informacij s terena v pisarno</h3><p>Ugotovitve pri stranki, na primer odstopanja v merah, napake pri montaži ali nove konstrukcijske zamisli, morajo čim hitreje doseči prave sodelavce: projektanta, računovodstvo in druge člane ekipe.</p></article>
+<article class="topic"><h3>Manj ročnega dela v računovodstvu</h3><p>V računovodstvu želite hitreje pripraviti poročila in preglede, ki jih potrebujete pri vodenju poslovanja.</p></article>
 </div></section>
 
-<section class="offer" id="ponudba" aria-labelledby="t-ponudba"><h2 id="t-ponudba">Ponudba</h2>
+<section class="steps" aria-labelledby="t-potek"><h2 id="t-potek">Kako bo potekalo sodelovanje?</h2>
+<div class="track"><span class="rail" aria-hidden="true"><i></i><b></b></span><ol class="flow">
+<li><span class="num">01</span><div class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><circle pathLength="1" cx="20" cy="20" r="13"/><path pathLength="1" d="M30 30 42 42"/><path pathLength="1" d="m14 20 4.5 4.5L27 16"/></svg><h3>Spoznavanje vašega dela</h3><p>Na uvodnem obisku in v pogovorih s sodelavci bomo pregledali vaše delovne procese, programe in dosedanji način dela ter izbrali projekte za začetek.</p></div></li>
+<li><span class="num">02</span><div class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><path pathLength="1" d="M11 5h18l8 8v30H11z"/><path pathLength="1" d="M29 5v8h8"/><path pathLength="1" d="M17 22h14M17 29h14M17 36h8"/></svg><h3>Prva delujoča rešitev</h3><p>Februarja bomo vzpostavili skupno zbirko znanja in pot od glasovnega zapisa do osnutkov sporočil ter ju preizkusili na resničnih primerih iz vašega dela.</p></div></li>
+<li><span class="num">03</span><div class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><path pathLength="1" d="M6 41 19 27l8 7L42 13"/><path pathLength="1" d="M31 12h11v11"/></svg><h3>Mesečno sodelovanje</h3><p>Od marca bomo vsak mesec uvedli novo rešitev ali izboljšali obstoječo. Najprej se bomo posvetili računovodstvu.</p></div></li>
+</ol></div></section>
+
+<section aria-labelledby="t-korak1"><h2 id="t-korak1">Prvi korak: vzpostavitev temeljev (februar 2027)</h2><p class="intro">Začeli bomo s prvima dvema potrebama, saj sta med seboj tesno povezani: vsak glasovni zapis s terena hkrati dopolni skupno zbirko znanja. Do konca februarja boste prejeli:</p>
+<div class="topics">
+<article class="topic"><h3>Pregled delovnih procesov v pisarni</h3><p>Z vsakim od šestih sodelavcev v pisarni se bom pogovoril o njegovem delu. Na tej podlagi boste prejeli kratek pregled programov, ki jih uporabljate, mest, kjer informacije nastajajo in se izgubljajo, ter predlog vrstnega reda izboljšav.</p></article>
+<article class="topic"><h3>Skupna zbirka znanja podjetja</h3><p>Vzpostavili bomo skupno zbirko za projekte, stranke, dogovore in odločitve. Sodelavci bodo lahko zastavili vprašanje, UI pa bo poiskal odgovor in navedel zapis, iz katerega izhaja. Začeli bomo s tremi do petimi tekočimi projekti.</p></article>
+<article class="topic"><h3>Od glasovnega zapisa do nalog za ekipo</h3><p>Ugotovitve s terena boste lahko narekovali v telefon. UI bo na tej podlagi pripravil zapis pri projektu in osnutke sporočil za sodelavce, ki jih zadeva. Nobeno sporočilo ne bo poslano brez vaše potrditve.</p></article>
+<article class="topic"><h3>Usposabljanje ekipe</h3><p>Pomagal vam bom urediti poslovne račune za orodja UI. Izvedli bomo skupno delavnico na vaših primerih, v prvih tednih uporabe pa vam bom na voljo za vprašanja in prilagoditve.</p></article>
+</div>
+<p class="example"><strong>Primer:</strong> pri stranki ugotovite, da se izmerjena širina ne ujema z načrtom, in to poveste v telefon. UI pri projektu pripravi zapis z datumom in merami ter osnutek sporočila projektantu s podatki za popravek načrta. Če gre za nov projekt, pripravi tudi osnutek obvestila računovodstvu, da projekt odpre. Vse osnutke pred pošiljanjem preberete, po potrebi popravite in potrdite.</p>
+<p class="done"><strong>Prvi korak je zaključen,</strong> ko pot od glasovnega zapisa do osnutkov sporočil deluje na petih resničnih primerih iz vašega dela in ko sodelavci v skupni zbirki znanja najdejo dogovore o izbranih projektih.</p></section>
+
+<section aria-labelledby="t-korak2"><h2 id="t-korak2">Drugi korak: mesečno sodelovanje (od marca 2027)</h2><p class="intro">Na kratkem mesečnem sestanku bomo skupaj izbrali naloge za naslednji mesec. Okvirni obseg je ena do dve rešitvi mesečno, odvisno od zahtevnosti. Mesečno sodelovanje vključuje tudi podporo, popravke in usposabljanje sodelavcev.</p>
+<div class="topics three">
+<article class="topic"><h3>Priprava računovodskih poročil</h3><p>Začeli bomo s poročilom ali pregledom, katerega priprava vam danes zahteva največ časa. Izbrali ga bomo že februarja, ko bom spoznal vaš računovodski program in možnosti izvoza podatkov.</p></article>
+<article class="topic"><h3>Tedenski pregled projektov</h3><p>Pregled odprtih nalog, odgovornih sodelavcev in odločitev, ki jih je treba sprejeti. Služi lahko kot podlaga za kratek redni sestanek.</p></article>
+<article class="topic open"><h3>Druge zamisli s srečanja</h3><p>Ostale zamisli bomo razvrstili glede na to, koliko časa vam prihranijo, in jih uvajali postopoma.</p></article>
+</div></section>
+
+<section aria-labelledby="t-podatki"><h2 id="t-podatki">Varovanje podatkov in odgovornost</h2>
+<div class="topics">
+<article class="topic"><h3>Varovanje podatkov</h3><p>Podatki bodo shranjeni v vašem skupnem prostoru. Za pripravo odgovorov jih obdela ponudnik orodij UI (Anthropic), ki pri poslovnih računih vsebine privzeto ne uporablja za učenje modelov. Pred začetkom bomo podpisali dogovor o varovanju zaupnih podatkov. Podatki o plačah in kadrovski podatki v prvi korak niso vključeni.</p></article>
+<article class="topic"><h3>Odločitve ostanejo pri strokovnjaku</h3><p>UI pripravlja osnutke, odločitve pa sprejemate vi. Mere, načrte, vknjižbe in sporočila pred uporabo vedno pregleda odgovorni sodelavec.</p></article>
+<article class="topic"><h3>Obstoječi programi ostanejo</h3><p>Rešitve bomo povezali z obstoječimi programi, kjer to omogočajo, sicer bomo uporabili izvoze podatkov. Če se izkaže, da posamezna zamisel ni izvedljiva ali ekonomsko upravičena, vas bom o tem obvestil in skupaj bomo izbrali drugo.</p></article>
+<article class="topic"><h3>Uporaba rešitev po zaključku sodelovanja</h3><p>Razvite rešitve boste lahko uporabljali in nadgrajevali tudi po zaključku sodelovanja, brez naročnine ali licence. Avtorske pravice in pravico do ponovne uporabe pristopov ohranim, pri čemer vaših podatkov ne razkrijem.</p></article>
+</div></section>
+
+<section class="offer" id="ponudba" aria-labelledby="t-ponudba"><h2 id="t-ponudba"><button type="button" class="toggle" aria-expanded="true" aria-controls="ponudba-vsebina"><span>Ponudba</span><span class="pill"><span class="lbl">Zapri</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></span></button></h2>
+<div class="fold" id="ponudba-vsebina"><div class="foldin">
 <dl>
-<div><dt>Naročnik</dt><dd>JAPI INŽENIRING d.o.o., Paradiž 4, 8210&nbsp;Trebnje</dd></div>
+<div><dt>Naročnik</dt><dd>JAPI INŽENIRING d.&nbsp;o.&nbsp;o., Paradiž 4, 8210&nbsp;Trebnje</dd></div>
 <div><dt>ID za DDV</dt><dd>SI48885053</dd></div>
-<div class="total"><dt>Korak 1</dt><dd>3.000&nbsp;EUR + DDV, enkratno</dd></div>
-<div><dt>Plačilo koraka 1</dt><dd>1.500&nbsp;EUR + DDV ob začetku in 1.500&nbsp;EUR + DDV, ko je korak končan.</dd></div>
-<div><dt>Obveza</dt><dd>S podpisom naročate samo korak 1. O koraku 2 se odločimo skupaj ob koncu februarja.</dd></div>
-<div class="total"><dt>Korak 2</dt><dd>3.000&nbsp;EUR + DDV na mesec</dd></div>
-<div><dt>Pogoji koraka 2</dt><dd>Začne se le, če se zanj odločita obe strani. Račun 10. v mesecu za tekoči mesec, rok plačila 8 dni, odpovedni rok en mesec. Pred začetkom podpišemo kratko pogodbo.</dd></div>
-<div><dt>Računi AI</dt><dd>Niso vključeni v ceno, plačujete jih neposredno ponudniku. Za šest uporabnikov je to po trenutnem ceniku okvirno 150&nbsp;USD na mesec brez davka (Claude Team, 25&nbsp;USD na uporabnika ob mesečnem plačevanju).</dd></div>
-<div><dt>Z vaše strani</dt><dd><ul><li>ena kontaktna oseba, približno eno uro na teden,</li><li>v februarju do tri ure časa vsakega od šestih sodelavcev v pisarni,</li><li>primeri vašega dela ter vpogled v programe, ki jih uporabljate.</li></ul></dd></div>
-<div><dt>Veljavnost</dt><dd>Ponudba velja do 15.&nbsp;1.&nbsp;2027.</dd></div>
-<div><dt>Ponudnik</dt><dd>ODOBRENO, Kristjan Zemljič s.&nbsp;p.<br>Kolodvorska cesta 2, 1290 Grosuplje<br>ID za DDV: SI61599964<br>Matična številka: 3983161000</dd><dd class="brandline">Ponudnik posluje pod blagovno znamko Global Disruption.</dd></div>
-</dl></section>
+<div><dt>Storitev</dt><dd>Uvajanje umetne inteligence v poslovne procese</dd></div>
+<div><dt>Prvi korak, cena brez DDV</dt><dd>3.000,00&nbsp;€</dd></div>
+<div><dt>DDV (22&nbsp;%)</dt><dd>660,00&nbsp;€</dd></div>
+<div class="total"><dt>Prvi korak, skupaj z DDV</dt><dd>3.660,00&nbsp;€</dd></div>
+<div><dt>Plačilni pogoji</dt><dd>Polovica ob začetku, polovica po zaključku prvega koraka.</dd></div>
+<div><dt>Obveznost naročnika</dt><dd>S potrditvijo ponudbe naročite samo prvi korak. O nadaljevanju se bomo skupaj odločili ob koncu februarja.</dd></div>
+<div class="total"><dt>Drugi korak, mesečno</dt><dd>3.000,00&nbsp;€ + DDV</dd></div>
+<div><dt>Pogoji drugega koraka</dt><dd>Mesečno sodelovanje se začne le, če se zanj odločita obe strani. Račun bo izdan 10. v mesecu za tekoči mesec, rok plačila je 8 dni, odpovedni rok pa en mesec. Pred začetkom bomo podpisali pogodbo o sodelovanju.</dd></div>
+<div><dt>Stroški orodij UI</dt><dd>Naročnine na orodja UI niso vključene v ceno in jih plačujete neposredno ponudniku. Za šest uporabnikov znašajo po trenutnem ceniku okvirno 150&nbsp;USD mesečno brez davka (Claude Team, 25&nbsp;USD na uporabnika pri mesečnem plačevanju).</dd></div>
+<div><dt>Sodelovanje naročnika</dt><dd><ul><li>kontaktna oseba, približno ena ura tedensko,</li><li>v februarju do tri ure vsakega od šestih sodelavcev v pisarni,</li><li>primeri vašega dela in vpogled v programe, ki jih uporabljate.</li></ul></dd></div>
+<div><dt>Veljavnost ponudbe</dt><dd>Do 15.&nbsp;1.&nbsp;2027. Ponudbo lahko potrdite z odgovorom po e-pošti.</dd></div>
+<div><dt>Ponudnik</dt><dd>ODOBRENO, Kristjan Zemljič s.&nbsp;p.<br>
+Kolodvorska cesta 2, 1290 Grosuplje<br>
+ID za DDV: SI61599964<br>
+Matična številka: 3983161000</dd><dd class="brandline">Ponudnik posluje pod blagovno znamko Global Disruption.</dd></div>
+</dl></div></div></section>
 </main>
-<footer><span>14.&nbsp;12.&nbsp;2026</span></footer>
+<footer><span>17.&nbsp;12.&nbsp;2026</span></footer>
 </div>
 <script>
+
+(function(){
+  const box=document.getElementById("ponudba"),btn=box.querySelector(".toggle"),lbl=box.querySelector(".lbl");
+  function set(open){box.classList.toggle("closed",!open);btn.setAttribute("aria-expanded",open);lbl.textContent=open?"Zapri":"Odpri";}
+  
+  function jump(){const f=box.querySelector(".fold");f.style.transition="none";set(true);void f.offsetHeight;setTimeout(()=>f.style.transition="",60);}
+  set(location.hash==="#ponudba");
+  btn.addEventListener("click",()=>set(box.classList.contains("closed")));
+  document.querySelectorAll('a[href="#ponudba"]').forEach(a=>a.addEventListener("click",jump));
+  addEventListener("hashchange",()=>{if(location.hash==="#ponudba")jump();});
+})();
+
+(function(){
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches||!("IntersectionObserver" in window))return;
+  const track=document.querySelector(".track"),rail=track.querySelector(".rail"),head=rail.querySelector("b"),li=[...track.querySelectorAll("li")];
+  li.forEach(l=>l.classList.add("wait"));track.style.setProperty("--p",0);
+  const GO=1150,STAY=420,OUT=1500,REST=3800;let first=true,run=false,seen=false,t0=0;
+  function stops(){const r=rail.getBoundingClientRect(),down=r.height>r.width;return li.map(l=>{const n=l.querySelector(".num").getBoundingClientRect();return Math.max(0,down?(n.top+n.height/2-r.top)/r.height:(n.left+n.width/2-r.left)/r.width);});}
+  const ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
+  function arrive(l){l.classList.remove("wait","hit");void l.offsetWidth;l.classList.add("hit");setTimeout(()=>l.classList.remove("hit"),900);}
+  function play(now){
+    const s=stops(),t=now-t0,end=2*GO+3*STAY+OUT;let h=s[0];
+    li.forEach((l,i)=>{const at=i*(GO+STAY);if(t>=at&&!l.done){l.done=true;arrive(l);}if(t>=at)h=s[i];if(i<2&&t>at+STAY&&t<at+STAY+GO)h=s[i]+(s[i+1]-s[i])*ease((t-at-STAY)/GO);});
+    const o=Math.max(0,Math.min(1,(t-2*GO-3*STAY)/OUT));
+    track.style.setProperty("--h",h);if(first)track.style.setProperty("--p",o>0?1:h);head.style.opacity=o>0?Math.max(0,1-3*o):1;
+    track.classList.toggle("whole",o>0&&o<1);
+    if(t<end)return requestAnimationFrame(play);
+    first=false;run=false;li.forEach(l=>l.done=false);setTimeout(go,REST);
+  }
+  function go(){if(run||!seen)return;run=true;t0=performance.now();requestAnimationFrame(play);}
+  new IntersectionObserver(e=>{seen=e[e.length-1].isIntersecting;go();},{threshold:.35}).observe(track);
+})();
 
 (function(){
   const cv=document.getElementById("brain"), ctx=cv.getContext("2d"), still=matchMedia("(prefers-reduced-motion: reduce)").matches;
   const COL=[[255,160,72],[176,160,255],[112,224,184],[116,206,240]], N=300, D=Math.max(2,Math.min(devicePixelRatio||1,2));
   let W=0,H=0,R=0,bolts=[],sparks=[],rotY=0,charge=0,mx=0,my=0,tx=0,ty=0,t0=performance.now(),next=0,seen=true,running=false;
-  function size(){const r=cv.getBoundingClientRect();if(!r.width)return;W=cv.width=r.width*D;H=cv.height=r.height*D;R=Math.min(W,H)*0.43;}
+  function size(){const r=cv.getBoundingClientRect();if(!r.width)return;W=cv.width=r.width*D;H=cv.height=r.height*D;R=Math.min(W,H)*0.41;}
   const pts=[],links=[];
   for(let i=0;i<N;i++){const y=1-2*(i+.5)/N,r=Math.sqrt(1-y*y),th=i*2.39996,j=0.88+Math.random()*0.12;pts.push({x:Math.cos(th)*r*j,y:y*j,z:Math.sin(th)*r*j});}
   for(let i=0;i<N;i++)for(let k=i+1;k<N;k++){const a=pts[i],b=pts[k];if((a.x-b.x)**2+(a.y-b.y)**2+(a.z-b.z)**2<0.045)links.push([i,k]);}
+  const WORDS=JSON.parse(cv.dataset.words), WN=WORDS.map((w,k)=>Math.round((k+.5)*N/WORDS.length)), FIRST=WORDS.indexOf("Skupna zbirka");
+  const order=[FIRST,...WORDS.map((_,k)=>k).filter(k=>k!==FIRST).sort(()=>Math.random()-.5)];
+  let lit={k:-1,born:0,step:0},big=0;
+  function rr(x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+  function labels(P,now){const u=W/cv.clientWidth||D,fs=big||Math.max(11.5*u,R*0.074),padX=fs*.6,h=fs*1.75;ctx.font=`600 ${fs}px Inter,"Segoe UI",Arial,sans-serif`;ctx.textBaseline="middle";
+    const L=WORDS.map((w,k)=>{const p=P[WN[k]],wd=ctx.measureText(w).width+padX*2,x=p.X>=W/2?p.X+6*D:p.X-6*D-wd;
+      return {k,w,p,wd,x:Math.max(2*D,Math.min(W-wd-2*D,x)),y:p.Y-h/2,a:Math.max(0,Math.min(1,(p.z+.1)/.5))};}).filter(l=>l.a>0);
+    const shown=[];L.sort((a,b)=>(b.k===lit.k)-(a.k===lit.k)||b.p.z-a.p.z).forEach(l=>{if(!shown.some(s=>l.x<s.x+s.wd+4*D&&s.x<l.x+l.wd+4*D&&l.y<s.y+h+3*D&&s.y<l.y+h+3*D))shown.push(l);});
+    shown.reverse().forEach(l=>{const c=COL[l.k%4],on=l.k===lit.k;
+      ctx.fillStyle=`rgba(${c},${l.a})`;ctx.beginPath();ctx.arc(l.p.X,l.p.Y,(on?4.2:2.6)*D,0,6.283);ctx.fill();
+      if(on){ctx.fillStyle=`rgba(${c},.22)`;ctx.beginPath();ctx.arc(l.p.X,l.p.Y,15*D,0,6.283);ctx.fill();}
+      rr(l.x,l.y,l.wd,h,h/2);ctx.fillStyle=on?`rgba(${c},${l.a})`:`rgba(43,35,78,${l.a*.88})`;ctx.fill();
+      ctx.lineWidth=1.2*D;ctx.strokeStyle=`rgba(${c},${l.a*(on?1:.6)})`;ctx.stroke();
+      ctx.fillStyle=on?`rgba(34,27,53,${l.a})`:`rgba(244,240,255,${l.a})`;ctx.fillText(l.w,l.x+padX,l.y+h/2+.5*D);});}
   const any=n=>Math.floor(Math.random()*n);
   function proj(p,ry,rx){const cy=Math.cos(ry),sy=Math.sin(ry),cx=Math.cos(rx),sx=Math.sin(rx);
     let x=p.x*cy-p.z*sy,z=p.x*sy+p.z*cy,y=p.y*cx-z*sx;z=p.y*sx+z*cx;const s=1/(1.9-z*.6);return {X:W/2+x*R*s*1.6,Y:H/2+y*R*s*1.6,z,s};}
   function jag(a,b,seg){const out=[a];for(let i=1;i<seg;i++){const t=i/seg,off=(Math.random()-.5)*R*0.12,nx=-(b.Y-a.Y),ny=b.X-a.X,l=Math.hypot(nx,ny)||1;
     out.push({X:a.X+(b.X-a.X)*t+nx/l*off,Y:a.Y+(b.Y-a.Y)*t+ny/l*off});}out.push(b);return out;}
   function burst(x,y,n,c){for(let i=0;i<n;i++){const a=Math.random()*6.283,v=(1+Math.random()*3)*D;sparks.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-D,l:1,c:c||COL[i%4]});}}
-  function strike(P){let k=any(N);for(let n=0;n<40&&P[k].z<0.2;n++)k=any(N);const c=COL[any(4)];bolts.push({i:any(N),k,life:1,c,big:1});burst(P[k].X,P[k].Y,14,c);charge=Math.min(2.5,charge+0.35);}
+  
+  function strike(P,now){for(let n=0;n<WORDS.length;n++){const w=order[(lit.step+n)%WORDS.length];if(P[WN[w]].z>0.25){lit={k:w,born:now,step:lit.step+n+1};break;}}
+    const k=WN[Math.max(0,lit.k)],c=COL[Math.max(0,lit.k)%4];bolts.push({i:any(N),k,life:1,c,big:1});burst(P[k].X,P[k].Y,14,c);charge=Math.min(2.5,charge+0.35);}
   function draw(now,dt){
     rotY+=(0.00028+charge*0.0014)*dt;tx+=(mx*0.6-tx)*.05;ty+=(my*0.5-ty)*.05;charge*=0.97;
     ctx.clearRect(0,0,W,H);
@@ -152,21 +250,23 @@ footer{margin-top:14px;padding:8px 0 0;font-size:8.5pt}
     if(dt&&Math.random()<0.07+charge*0.25){const [i,k]=links[any(links.length)];let e=k;
       for(let s=0;s<3;s++){const nb=links.filter(l=>l[0]===e||l[1]===e),l=nb[any(nb.length)];e=l[0]===e?l[1]:l[0];}
       bolts.push({i,k:e,life:1,c:Math.random()<.6?COL[any(4)]:[255,255,255]});}
-    if(dt&&now>next){next=now+1700;strike(P);}
+    if(dt&&now>next){next=now+1700;strike(P,now);}
     bolts.forEach(b=>{const path=jag(P[b.i],P[b.k],b.big?9:5);
       [[6*D,0.14],[2.2*D,0.5],[D,1]].forEach(([w,a])=>{ctx.lineWidth=w;ctx.strokeStyle=`rgba(${b.c},${a*b.life})`;ctx.beginPath();path.forEach((q,n)=>n?ctx.lineTo(q.X,q.Y):ctx.moveTo(q.X,q.Y));ctx.stroke();});
       ctx.fillStyle=`rgba(255,190,120,${b.life})`;ctx.beginPath();ctx.arc(P[b.k].X,P[b.k].Y,3*D*b.life,0,6.283);ctx.fill();if(dt)b.life-=0.05;});
     bolts=bolts.filter(b=>b.life>0);
+    labels(P,now);
     sparks.forEach(s=>{if(dt){s.x+=s.vx;s.y+=s.vy;s.vy+=0.1*D;s.l-=0.024;}ctx.fillStyle=`rgba(${s.c},${Math.max(0,s.l)})`;ctx.beginPath();ctx.arc(s.x,s.y,1.9*D,0,6.283);ctx.fill();});
     sparks=sparks.filter(s=>s.l>0);
   }
   
-  function pose(){if(!W)size();bolts=[];sparks=[];draw(0,0);const P=pts.map(p=>proj(p,rotY+tx,0.28+ty));
-    for(let n=0;n<3;n++)strike(P);sparks.forEach(s=>{const q=2+Math.random()*9;s.x+=s.vx*q;s.y+=s.vy*q;s.l=.5+Math.random()*.5;});draw(0,0);charge=0;}
+  function pose(){if(!W)size();bolts=[];sparks=[];lit={k:-1,born:0,step:0};charge=0;
+    let best=-9,at=0;for(let a=0;a<6.28;a+=.05){const z=proj(pts[WN[FIRST]],a,.28).z;if(z>best){best=z;at=a;}}rotY=at-.25;tx=ty=0;const P=pts.map(p=>proj(p,rotY+tx,0.28+ty));
+    strike(P,0);for(let n=0;n<2;n++)bolts.push({i:any(N),k:any(N),life:1,c:COL[n+1],big:1});sparks.forEach(s=>{const q=2+Math.random()*9;s.x+=s.vx*q;s.y+=s.vy*q;s.l=.5+Math.random()*.5;});draw(0,0);charge=0;}
   function frame(now){if(!seen||still){running=false;return}running=true;const dt=Math.max(1,Math.min(50,now-t0));t0=now;if(W)draw(now,dt);else size();requestAnimationFrame(frame);}
   const start=()=>{if(!running&&!still){running=true;t0=performance.now();requestAnimationFrame(frame);}};
   
-  W=H=cv.width=cv.height=900;R=W*0.43;pose();document.getElementById("brainstill").src=cv.toDataURL("image/png");W=0;
+  W=H=cv.width=cv.height=1000;R=W*0.41;big=44;pose();big=0;document.getElementById("brainstill").src=cv.toDataURL("image/png");W=0;
   size();pose();start();
   addEventListener("resize",()=>{if(matchMedia("print").matches)return;size();pose();});
   if("IntersectionObserver" in window)new IntersectionObserver(e=>{seen=e[e.length-1].isIntersecting;if(seen)start();}).observe(cv);
